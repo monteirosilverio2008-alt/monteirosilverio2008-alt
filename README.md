@@ -1,10 +1,10 @@
 # 👨‍💻 Gabriel Monteiro
 
 ```bash
+monteirosilverio2008@gmail.com:~$ whoami
+
 Estudante de Análise e Desenvolvimento de Sistemas
-
 Desenvolvedor em formação
-
 Apaixonado por programação e tecnologia.
 ```
 ---
@@ -101,14 +101,19 @@ $ cat technologies.txt
 $ ./github-stats.sh
 ```
 
-\<p align="center">
-&#x20; \<img height="165em" src="[https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=chartreuse-dark&include_all_commits=true&locale=pt-br&hide_border=true](https://github-readme-stats.vercel.app/api?username=SEU_USUARIO\&show_icons=true\&theme=chartreuse-dark\&include_all_commits=true\&locale=pt-br\&hide_border=true)"/>
-&#x20; \<img height="165em" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=chartreuse-dark&locale=pt-br&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO\&layout=compact\&theme=chartreuse-dark\&locale=pt-br\&hide_border=true)"/>
-\</p>
 
-\<p align="center">
-&#x20; \<img width="90%" src="[https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO&theme=chartreuse-dark&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=SEU_USUARIO\&theme=chartreuse-dark\&hide_border=true)"/>
-\</p>
+<p align="center">
+  <img height="165em"
+    src="https://github-readme-stats.vercel.app/api?username=monteirosilverio2008-alt&show_icons=true&theme=chartreuse-dark&include_all_commits=true&locale=pt-br&hide_border=true"/>
+
+  <img height="165em"
+    src="https://github-readme-stats.vercel.app/api/top-langs/?username=monteirosilverio2008-alt&layout=compact&theme=chartreuse-dark&locale=pt-br&hide_border=true"/>
+</p>
+
+<p align="center">
+  <img width="90%"
+    src="https://github-readme-streak-stats.herokuapp.com/?user=monteirosilverio2008-alt&theme=chartreuse-dark&hide_border=true"/>
+</p>
 
 ---
 
@@ -117,8 +122,6 @@ $ ./github-stats.sh
 ```bash
 
 ```
-
-- [x] Iniciar minha jornada na programação.
 - [x] Aprender lógica de programação.
 - [x] Desenvolver projetos acadêmicos.
 - [ ] Aprofundar meus estudos em SQL.
@@ -128,15 +131,23 @@ $ ./github-stats.sh
 ---
 
 ## 📫 Contato
+Vamos construir algo incrível!
 
 ```bash
 monteirosilverio2008@gmail.com
-
-"Vamos construir algo incrível!"
 ```
 
-\<p align="center">   \<a href="[https://github.com/SEU_USUARIO](https://github.com/SEU_USUARIO)">     \<img src="[https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge\&logo=github\&logoColor=black)"/>   \</a> \</p>
+<p align="center">
+  <a href="https://github.com/monteirosilverio2008-alt">
+    <img src="https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black" alt="Meu GitHub"/>
+  </a>
+</p>
 
-\<p align="center">   \<i>"Every expert was once a beginner."\</i> \</p>
+<p align="center">
+  <i>"Every expert was once a beginner."</i>
+</p>
 
-\<p align="center">   \<img src="[https://capsule-render.vercel.app/api?type=waving&color=00FF41&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=00FF41\&height=100\&section=footer)"/> \</p>
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=00FF41&height=100&section=footer" alt="Rodapé verde"/>
+</p>
+
