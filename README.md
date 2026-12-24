@@ -64,47 +64,10 @@ Projeto pessoal inspirado no universo Pokémon, com sistema de batalhas, captura
 
 ### 💻 Exercícios de programação
 
-Coleção de exercícios e desafios para desenvolver meu raciocínio lógico e aprimorar meus conhecimentos em programação.
+Coleção de exercícios e desafios para desenvolver meu raciocínio lógico e aprimorar meus conhecimentos em programação Como Beecrod e lista do Professores.
 
-**Conceitos praticados:**
 
-- Algoritmos e lógica.
-- Ponteiros.
-- Structs.
-- Funções.
-- Vetores e matrizes.
-- Ordenação e contagem.
-
-[🔗 Acessar repositório](https://github.com/SEU_USUARIO/exercicios-programacao)
-
-## **Lan House — Banco de Dados**
-
-Projeto acadêmico de modelagem e desenvolvimento de banco de dados.
-
-Desenvolvimento de um banco de dados relacional para gerenciamento de uma Lan House, incluindo clientes, funcionários, computadores, periféricos, aluguéis e competições.
-
-Conceitos utilizados:
-
-Criação de tabelas com CREATE TABLE.
-
-Inserção de registros com INSERT INTO.
-
-Chaves primárias (PRIMARY KEY).
-
-Chaves estrangeiras (FOREIGN KEY).
-
-Relacionamentos entre tabelas.
-
-Organização e estruturação de banco de dados relacional.
-
-Tecnologia utilizada:
-
-<p>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="35" alt="SQL"/>
-</p>
-
-🔗 Acessar projeto Lan-house
-
+[🔗 Acessar repositório do Beecrowd](https://github.com/monteirosilverio2008-alt/Resolucao-Beecrowd)
 
 ---
 
@@ -116,19 +79,19 @@ $ cat technologies.txt
 
 **Linguagens:**
 
-\<p align="left">
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg)" width="42" alt="C"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg)" width="42" alt="C++"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg)" width="42" alt="MySQL"/>
-\</p>
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="42" alt="PostgreSQL"/> <palign="left"> <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="42" alt="C"/>
+
+
 
 **Ferramentas:**
 
-\<p align="left">
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg)" width="42" alt="Git"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg)" width="42" alt="GitHub"/>
-&#x20; \<img src="[https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg](https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg)" width="42" alt="Linux"/>
-\</p>
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/git/git-original.svg" width="42" alt="Git"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/github/github-original.svg" width="42" alt="GitHub"/>
+
+
 
 ---
 
@@ -152,7 +115,7 @@ $ ./github-stats.sh
 ## 🎯 Objetivos atuais
 
 ```bash
-$ cat goals.txt
+
 ```
 
 - [x] Iniciar minha jornada na programação.
@@ -167,7 +130,9 @@ $ cat goals.txt
 ## 📫 Contato
 
 ```bash
-gabriel@github:~$ echo "Vamos construir algo incrível!"
+monteirosilverio2008@gmail.com
+
+"Vamos construir algo incrível!"
 ```
 
 \<p align="center">   \<a href="[https://github.com/SEU_USUARIO](https://github.com/SEU_USUARIO)">     \<img src="[https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge&logo=github&logoColor=black](https://img.shields.io/badge/GitHub-00FF41?style=for-the-badge\&logo=github\&logoColor=black)"/>   \</a> \</p>
