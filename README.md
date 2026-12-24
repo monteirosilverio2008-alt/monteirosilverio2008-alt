@@ -1,10 +1,10 @@
 # 👨‍💻 Gabriel Monteiro
 
 ```bash
-gabriel@github:~$ whoami
-
 Estudante de Análise e Desenvolvimento de Sistemas
+
 Desenvolvedor em formação
+
 Apaixonado por programação e tecnologia.
 ```
 ---
@@ -12,22 +12,37 @@ Apaixonado por programação e tecnologia.
 ## 🖥️ Sobre mim
 
 ```yaml
-nome: Gabriel Monteiro
-curso: Análise e Desenvolvimento de Sistemas
-foco:
+Nome: Gabriel Monteiro Silverio
+Curso: Análise e Desenvolvimento de Sistemas
+Foco:
+
   - Desenvolvimento de Software
   - Engenharia de Software
   - Desenvolvimento Back-end
-interesses:
+
+Interesses:
+
   - Programação
   - Tecnologia
   - Segurança da Informação
-objetivo: Evoluir como desenvolvedor
+
+Objetivo: Evoluir como desenvolvedor
 ```
 
 ---
 
 ## 🚀 Projetos em destaque
+### **Lan House — Banco de Dados**
+
+Projeto acadêmico de modelagem e desenvolvimento de banco de dados.
+
+Desenvolvimento de um banco de dados relacional para gerenciamento de uma Lan House, incluindo clientes, funcionários, computadores, periféricos, aluguéis e competições.
+
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" width="42" alt="PostgreSQL"/>
+
+🔗 [Acessar projeto Lan-house](https://github.com/monteirosilverio2008-alt/Lan-house/blob/main/Banco%20de%20Dados)
 
 ### 🎮 PokeMINI
 
@@ -41,6 +56,9 @@ Projeto pessoal inspirado no universo Pokémon, com sistema de batalhas, captura
 - Vetores e manipulação de dados.
 - Sistema de combate.
 - Arquivos e salvamento de informações.
+
+<p align="left">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/c/c-original.svg" width="42" alt="C"/>
 
 [🔗 Acessar repositório](https://github.com/SEU_USUARIO/Projeto-Mini-Pokemon)
 
@@ -59,19 +77,33 @@ Coleção de exercícios e desafios para desenvolver meu raciocínio lógico e a
 
 [🔗 Acessar repositório](https://github.com/SEU_USUARIO/exercicios-programacao)
 
-### 🗄️ Estudos de Banco de Dados
+## **Lan House — Banco de Dados**
 
-Atividades acadêmicas e exercícios de SQL para praticar consultas e manipulação de bancos de dados.
+Projeto acadêmico de modelagem e desenvolvimento de banco de dados.
 
-**Conceitos praticados:**
+Desenvolvimento de um banco de dados relacional para gerenciamento de uma Lan House, incluindo clientes, funcionários, computadores, periféricos, aluguéis e competições.
 
-- SELECT e WHERE.
-- INNER JOIN.
-- INSERT e UPDATE.
-- Modelagem de dados.
-- Relacionamento entre tabelas.
+Conceitos utilizados:
 
-[🔗 Acessar repositório](https://github.com/SEU_USUARIO/estudos-sql)
+Criação de tabelas com CREATE TABLE.
+
+Inserção de registros com INSERT INTO.
+
+Chaves primárias (PRIMARY KEY).
+
+Chaves estrangeiras (FOREIGN KEY).
+
+Relacionamentos entre tabelas.
+
+Organização e estruturação de banco de dados relacional.
+
+Tecnologia utilizada:
+
+<p>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" width="35" alt="SQL"/>
+</p>
+
+🔗 Acessar projeto Lan-house
 
 
 ---
